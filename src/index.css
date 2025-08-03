@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-calm-50 to-lavender-50 min-h-screen font-sans;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer components {
+  .glass-effect {
+    @apply bg-white/80 backdrop-blur-sm border border-white/20 shadow-lg;
+  }
+  
+  .meditation-card {
+    @apply glass-effect rounded-2xl p-6 hover:shadow-xl transition-all duration-300;
+  }
+  
+  .breathing-circle {
+    @apply w-32 h-32 rounded-full bg-gradient-to-br from-primary-400 to-lavender-400 flex items-center justify-center text-white font-semibold text-xl;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-calm-100;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-calm-300 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-calm-400;
+}
+
+/* Custom slider styling */
+.slider::-webkit-slider-thumb {
+  @apply appearance-none w-5 h-5 bg-gradient-to-r from-primary-500 to-lavender-500 rounded-full cursor-pointer shadow-lg;
+}
+
+.slider::-moz-range-thumb {
+  @apply appearance-none w-5 h-5 bg-gradient-to-r from-primary-500 to-lavender-500 rounded-full cursor-pointer border-0 shadow-lg;
+}
+
+.slider::-ms-thumb {
+  @apply appearance-none w-5 h-5 bg-gradient-to-r from-primary-500 to-lavender-500 rounded-full cursor-pointer shadow-lg;
+} 
